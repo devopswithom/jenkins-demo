@@ -1,0 +1,14 @@
+pipeline {
+    agent any
+
+    stages {
+        stage('Hello') {
+            steps {
+                echo 'Hello World'
+                sh 'touch demo.txt'
+                sh 'pwd'
+                sh  'touch vs-code.txt'
+            }
+        }
+    }
+}
